@@ -11,10 +11,10 @@
 
 ## The Three Commands
 
-| Command | What it does |
-|---|---|
-| `kubectl drain <node>` | Evicts all pods gracefully, then marks node unschedulable (cordon) |
-| `kubectl cordon <node>` | Marks node unschedulable — existing pods stay, no new pods scheduled |
+| Command                   | What it does                                                                      |
+| ------------------------- | --------------------------------------------------------------------------------- |
+| `kubectl drain <node>`    | Evicts all pods gracefully, then marks node unschedulable (cordon)                |
+| `kubectl cordon <node>`   | Marks node unschedulable — existing pods stay, no new pods scheduled              |
 | `kubectl uncordon <node>` | Marks node schedulable again — pods don't auto-return, but new ones can land here |
 
 ---
