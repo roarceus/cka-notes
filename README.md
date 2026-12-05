@@ -151,7 +151,7 @@ Notes are concise and exam-focused — each file covers the key concepts, comman
 - [x] Application Failure
 - [x] Control Plane Failure
 - [x] Worker Node Failure
-- [ ] Network Troubleshooting
+- [x] Network Troubleshooting
 
 ---
 
